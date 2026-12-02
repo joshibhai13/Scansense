@@ -1,3 +1,4 @@
+# Unsigned iOS IPA build workflow (manual trigger via workflow_dispatch)
 name: Build Unsigned iOS IPA
 
 on:
@@ -5,7 +6,8 @@ on:
 
 jobs:
   build-unsigned-ios:
-    name: Build Unsigned iOS IPA
+    # Unsigned iOS IPA build workflow (manual trigger via workflow_dispatch)
+name: Build Unsigned iOS IPA
     runs-on: macos-latest
 
     steps:
