@@ -132,7 +132,6 @@ public final class ScanSenseLiveCameraView: ExpoView, AVCaptureVideoDataOutputSa
   }
 
   deinit {
-    lifecycleManager?.unregister(self)
     sessionQueue.async { [session] in
       if session.isRunning {
         session.stopRunning()
